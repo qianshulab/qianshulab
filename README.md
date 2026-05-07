@@ -1,76 +1,63 @@
 <p align="center">
   <a href="https://qianshulab.com">
-    <img src="assets/banner.svg" alt="qianshulab - Security Research, AppSec Automation, Mobile Security" width="100%" />
+    <img src="assets/banner.svg" alt="乾枢实验室 qianshulab - Reverse Analysis, Mobile Security, Vulnerability Research, Security Tooling" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <strong>Security Research · Mobile AppSec · Reverse Engineering · Automation</strong>
+  <strong>Reverse Analysis · Mobile Security · Vulnerability Research · Security Tooling</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/qianshulab?tab=repositories">
-    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-111827?style=flat-square&logo=github&logoColor=white">
-  </a>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111">
-  <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white">
-  <img alt="AppSec" src="https://img.shields.io/badge/AppSec-2563EB?style=flat-square">
-  <img alt="Automation" src="https://img.shields.io/badge/Automation-16A34A?style=flat-square">
+  <img alt="Reverse" src="https://img.shields.io/badge/Reverse-0B1220?style=for-the-badge&logo=gnometerminal&logoColor=00E5FF">
+  <img alt="Mobile Security" src="https://img.shields.io/badge/Mobile_Security-111827?style=for-the-badge&logo=android&logoColor=3DDC84">
+  <img alt="Vulnerability Research" src="https://img.shields.io/badge/Vuln_Research-1F2937?style=for-the-badge&logo=burpsuite&logoColor=FF6633">
+  <img alt="Security Tooling" src="https://img.shields.io/badge/Security_Tooling-052E2B?style=for-the-badge&logo=python&logoColor=7DD3FC">
 </p>
 
 ---
 
 ### About
 
-I focus on practical security research and repeatable assessment workflows, especially around mobile applications, AppSec automation, reverse engineering, and AI-assisted security work.
+乾枢实验室是一个网络安全爱好者创建和维护的个人实验室。
 
-My work is usually driven by one goal: turn field experience into structured methods, reusable checks, and tooling that reduces manual review cost without weakening evidence quality.
-
-### Research Areas
-
-| Area | Focus |
-| --- | --- |
-| Mobile Security | Android, iOS, HarmonyOS, WebView, H5, mini-programs, SDK scenarios |
-| Reverse Engineering | Frida instrumentation, JADX analysis, IDA workflows, traffic analysis |
-| AppSec Automation | Metadata parsing, checklist execution, evidence validation, review workflow automation |
-| Security Methodology | OWASP MASVS / MASTG alignment, test case normalization, finding reproduction |
-| Knowledge Systems | Structured notes, reusable templates, research playbooks, delivery checklists |
-
-### Working Style
-
-| Principle | Practice |
-| --- | --- |
-| Reproducible evidence | Keep commands, versions, inputs, outputs, screenshots, and traffic traces traceable. |
-| Clear severity reasoning | Separate exploitability, impact, affected scope, and business context. |
-| Repeatable workflow | Convert recurring manual checks into scripts, templates, or checklists. |
-| Responsible research | Work within authorization boundaries and keep sensitive details out of public notes. |
-| Practical output | Prefer tools and notes that help real testing, review, and remediation work. |
-
-### Toolkit
+这里主要记录逆向分析、移动安全、漏洞挖掘和安全工具开发相关的学习、实验与工具化尝试。内容保持低调、实用、可复现，避免公开任何未授权目标、真实对象信息或敏感细节。
 
 ```text
-Languages      Python, Java, JavaScript, Shell
-Mobile         Android, iOS, HarmonyOS, WebView, H5
-Security       Burp Suite, Frida, JADX, IDA Pro, OpenVPN
-Automation     CLI tools, desktop utilities, parsers, report QA workflows
-AI Workflow    Codex, OpenAI API, prompt engineering, assisted review
-Knowledge      SiYuan, structured notes, checklists, research databases
+qianshulab
+  mode      learn -> verify -> document -> automate
+  focus     reverse analysis / mobile security
+  interest  vulnerability research / security tooling
 ```
 
-### Current Direction
+### Focus
 
-- Building cleaner mobile security assessment workflows from collection to review.
-- Turning AppSec field notes into structured playbooks and reusable testing templates.
-- Improving automation for repetitive evidence checks, metadata comparison, and quality control.
-- Exploring AI-assisted security work while keeping human review and verification explicit.
+| Direction | Notes |
+| --- | --- |
+| Reverse Analysis | APK / IPA / HAP analysis, dynamic instrumentation, traffic and runtime behavior observation |
+| Mobile Security | Android, iOS, HarmonyOS, WebView, H5, mini-program and SDK security testing |
+| Vulnerability Research | Reproduction, root cause analysis, impact reasoning, remediation verification |
+| Security Tooling | Small tools, parsers, checklists, scripts, review helpers and repeatable workflows |
 
-### Public Notes
+### Toolbox
 
-This profile intentionally keeps private client work, internal tools, and sensitive assessment details out of public view. Public repositories and notes here are focused on reusable methods, safe examples, and general engineering practice.
+| Area | Tools |
+| --- | --- |
+| Reverse | Frida, JADX, IDA Pro, objection, apktool |
+| Traffic | Burp Suite, mitmproxy, OpenVPN, packet capture workflows |
+| Development | Python, Java, JavaScript, Shell |
+| Knowledge | SiYuan, structured notes, testing templates, research playbooks |
+| AI-assisted Work | Codex, OpenAI API, prompt workflows, review assistance |
+
+### Notes
+
+- Prefer small, verifiable experiments over broad claims.
+- Keep commands, environment, evidence, and conclusions traceable.
+- Turn repeated testing steps into scripts, templates, or checklists.
+- Separate learning notes, public examples, and sensitive real-world details.
 
 ---
 
 <p align="center">
-  Practical security research, repeatable workflows, and tools that remove friction.
+  <sub>Personal notes on security research, mobile analysis, and practical tooling.</sub>
 </p>
