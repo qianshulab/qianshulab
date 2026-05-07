@@ -1,6 +1,6 @@
 <svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">乾枢实验室 profile banner</title>
-  <desc id="desc">暗色网络安全实验室风格横幅，聚焦逆向分析、移动安全、漏洞挖掘和安全工具开发。</desc>
+  <title id="title">Qianshu Lab profile banner</title>
+  <desc id="desc">A dark cyber security laboratory banner focused on reverse analysis, mobile security, vulnerability research, and security tooling.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#020617"/>
@@ -73,9 +73,9 @@
     <circle cx="852" cy="276" r="5" fill="#F97316"/>
     <circle cx="946" cy="238" r="5" fill="#F97316"/>
 
-    <text x="850" y="126" fill="#94A3B8" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="0">移动目标</text>
-    <text x="852" y="196" fill="#94A3B8" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="0">运行跟踪</text>
-    <text x="852" y="258" fill="#94A3B8" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="0">补丁差异</text>
+    <text x="850" y="126" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">mobile.target</text>
+    <text x="852" y="196" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">runtime.trace</text>
+    <text x="852" y="258" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">patch.diff</text>
   </g>
 
   <g>
@@ -98,17 +98,17 @@
   <g>
     <text x="80" y="132" fill="#F8FAFC" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0">乾枢实验室</text>
     <text x="84" y="174" fill="#67E8F9" font-family="Consolas, 'Cascadia Mono', monospace" font-size="30" font-weight="700" letter-spacing="0">qianshulab.com</text>
-    <text x="84" y="212" fill="#CBD5E1" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="23" letter-spacing="0">逆向分析 / 移动安全 / 漏洞挖掘 / 安全工具开发</text>
+    <text x="84" y="212" fill="#CBD5E1" font-family="Consolas, 'Cascadia Mono', monospace" font-size="22" letter-spacing="0">Reverse Analysis / Mobile Security / Vulnerability Research / Security Tooling</text>
   </g>
 
   <g font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" font-weight="700">
     <rect x="80" y="356" width="118" height="30" rx="6" fill="#082F49" stroke="#22D3EE" stroke-opacity="0.45"/>
-    <text x="124" y="376" fill="#CFFAFE" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif">逆向</text>
+    <text x="104" y="376" fill="#CFFAFE">REVERSE</text>
     <rect x="212" y="356" width="106" height="30" rx="6" fill="#052E2B" stroke="#34D399" stroke-opacity="0.45"/>
-    <text x="249" y="376" fill="#D1FAE5" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif">移动</text>
+    <text x="239" y="376" fill="#D1FAE5">MOBILE</text>
     <rect x="332" y="356" width="86" height="30" rx="6" fill="#431407" stroke="#F97316" stroke-opacity="0.52"/>
-    <text x="357" y="376" fill="#FED7AA" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif">漏洞</text>
+    <text x="357" y="376" fill="#FED7AA">VULN</text>
     <rect x="432" y="356" width="104" height="30" rx="6" fill="#111827" stroke="#94A3B8" stroke-opacity="0.42"/>
-    <text x="468" y="376" fill="#E5E7EB" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif">工具</text>
+    <text x="458" y="376" fill="#E5E7EB">TOOLS</text>
   </g>
 </svg>

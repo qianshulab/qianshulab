@@ -5,6 +5,15 @@
 </p>
 
 <p align="center">
+  <a href="README.md">
+    <img alt="English" src="https://img.shields.io/badge/LANG-ENGLISH-020617?style=flat-square&logo=readme&logoColor=00E5FF">
+  </a>
+  <a href="README.zh-CN.md">
+    <img alt="Chinese" src="https://img.shields.io/badge/LANG-CN-111827?style=flat-square&logo=readme&logoColor=9FEF00">
+  </a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=860&lines=Reverse+Analysis;Mobile+Security;Vulnerability+Research;Security+Tooling;Learn+%E2%86%92+Verify+%E2%86%92+Document+%E2%86%92+Automate" alt="Typing SVG" />
 </p>
 
@@ -32,9 +41,20 @@
 | `0x03` | Vulnerability Research | Reproduction, root cause analysis, impact reasoning, remediation verification |
 | `0x04` | Security Tooling | Parsers, scripts, checklists, workflow automation, small security utilities |
 
-```text
-qianshulab::research
-  target     reverse analysis / mobile security
-  path       vulnerability research / security tooling
-  rule       authorized scope only
-```
+---
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=qianshulab&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" alt="Security lab trophies" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=qianshulab&theme=tokyonight&hide_border=true" alt="Research streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=qianshulab&theme=react-dark&hide_border=true&area=true&height=260&custom_title=Activity%20Trace" alt="Activity trace" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=qianshulab&label=TRACE&color=00e5ff&style=flat-square" alt="Profile trace" />
+</p>
