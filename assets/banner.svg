@@ -1,0 +1,60 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">qianshulab GitHub profile banner</title>
+  <desc id="desc">A dark technical banner for security research and AppSec automation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="0.45" stop-color="#111827"/>
+      <stop offset="1" stop-color="#082F49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="60" x2="1110" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.22 0 0 0 0 0.74 0 0 0 0 0.96 0 0 0 0.35 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#grid)"/>
+
+  <path d="M96 260 C230 178 314 302 448 222 C582 142 664 196 770 142 C882 84 992 118 1164 72" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" filter="url(#softGlow)"/>
+  <path d="M92 282 C256 218 330 330 500 252 C644 186 725 228 850 168 C966 112 1074 158 1178 116" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+
+  <g opacity="0.86">
+    <rect x="872" y="72" width="258" height="172" rx="18" fill="#020617" fill-opacity="0.58" stroke="#38BDF8" stroke-opacity="0.22"/>
+    <circle cx="910" cy="114" r="7" fill="#22C55E"/>
+    <circle cx="934" cy="114" r="7" fill="#F59E0B"/>
+    <circle cx="958" cy="114" r="7" fill="#38BDF8"/>
+    <path d="M910 154 H1088" stroke="#94A3B8" stroke-opacity="0.42" stroke-width="4" stroke-linecap="round"/>
+    <path d="M910 184 H1034" stroke="#94A3B8" stroke-opacity="0.26" stroke-width="4" stroke-linecap="round"/>
+    <path d="M910 214 H1068" stroke="#94A3B8" stroke-opacity="0.26" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <text x="96" y="130" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="0">qianshulab</text>
+    <text x="100" y="178" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="0">Security Research / AppSec Automation / Mobile Security</text>
+    <text x="100" y="220" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="0">Practical tooling for repeatable security assessment and delivery quality.</text>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">
+    <rect x="100" y="258" width="92" height="30" rx="15" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.32"/>
+    <text x="123" y="278" fill="#E0F2FE">Python</text>
+    <rect x="204" y="258" width="104" height="30" rx="15" fill="#22C55E" fill-opacity="0.14" stroke="#22C55E" stroke-opacity="0.32"/>
+    <text x="229" y="278" fill="#DCFCE7">Mobile</text>
+    <rect x="320" y="258" width="100" height="30" rx="15" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.32"/>
+    <text x="345" y="278" fill="#FEF3C7">AppSec</text>
+    <rect x="432" y="258" width="130" height="30" rx="15" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.32"/>
+    <text x="456" y="278" fill="#EDE9FE">Automation</text>
+  </g>
+</svg>
