@@ -1,9 +1,3 @@
-<div align="center">
-
-<!-- profile README for qianshulab -->
-
-<img src="./assets/banner.svg" alt="qianshulab - Security Research / AppSec Automation / Mobile Security" width="100%" />
-
 # qianshulab
 
 **Security Research · AppSec Automation · Mobile Security · AI-assisted Tooling**
@@ -15,8 +9,6 @@ I build practical tools for security review, mobile application assessment, and 
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![AppSec](https://img.shields.io/badge/AppSec-111827?style=flat-square)
 ![Automation](https://img.shields.io/badge/Automation-2563EB?style=flat-square)
-
-</div>
 
 ---
 
@@ -65,8 +57,4 @@ It focuses on low-level but costly delivery issues:
 
 ---
 
-<div align="center">
-
-<sub>Practical security research, repeatable delivery, and tools that remove friction.</sub>
-
-</div>
+Practical security research, repeatable delivery, and tools that remove friction.
