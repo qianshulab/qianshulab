@@ -1,21 +1,21 @@
 <p align="right"><strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a></p>
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Qianshu Lab — mobile security, reverse engineering, and practical tools" width="100%" />
+  <img src="./assets/banner.svg" alt="Qianshu Lab — a playground for tools, experiments, and odd ideas" width="100%" />
 </p>
 
-### About
+<h3 align="center">Build a little. Break a little. Learn a lot.</h3>
+<p align="center">写点代码，拆点东西，偶尔把它们重新装好。</p>
 
-**Qianshu Lab / 乾枢实验室** focuses on mobile application security and reverse engineering. I study how client software behaves on authorized test devices, verify what I observe, and turn repeatable work into public tools.
+```text
+$ whoami
+a curious builder with too many tabs open
 
-**Current interests:** APK and IPA analysis · Android and iOS test workflows · runtime observation · security tooling
+$ ls ~/playground
+code/  security/  automation/  weird-ideas/
 
-### Selected work
+$ cat status.txt
+debugging something that worked yesterday
+```
 
-- **[Mobius Device Lab](https://github.com/qianshulab/mobius-device-lab)** — A preview workbench for authorized Android and jailbroken iOS devices. Brings package inspection, device operations, network debugging, and Frida Server management into one desktop app.
-- **[IPA Download Tool](https://github.com/qianshulab/ipatool-gui)** — A Windows and macOS interface for downloading App Store IPAs you can access, with Apple ID sign-in, two-factor authentication, app search, and IPA validation.
-- **[MimicWX-Linux](https://github.com/qianshulab/MimicWX-Linux)** — An independently maintained derivative of [aisuyi065/MimicWX-Linux](https://github.com/aisuyi065/MimicWX-Linux) that connects the Linux WeChat client to REST and WebSocket consumers for messages and files.
-
-### Get in touch
-
-For project questions or collaboration, [open an issue in the relevant repository](https://github.com/qianshulab?tab=repositories).
+<p align="center"><a href="https://github.com/qianshulab?tab=repositories">Peek at the projects ↗</a></p>
