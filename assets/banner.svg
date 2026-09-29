@@ -1,115 +1,35 @@
-<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Qianshu Lab profile banner</title>
-  <desc id="desc">A dark cyber security laboratory banner focused on reverse analysis, mobile security, vulnerability research, and security tooling.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Qianshu Lab</title>
+  <desc id="desc">Mobile security, reverse engineering, and practical tools. Trace, verify, build.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#020617"/>
-      <stop offset="0.5" stop-color="#06131A"/>
-      <stop offset="1" stop-color="#071B16"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#101C2A"/>
     </linearGradient>
-    <linearGradient id="neon" x1="84" y1="64" x2="1130" y2="344" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#00E5FF"/>
-      <stop offset="0.46" stop-color="#34D399"/>
-      <stop offset="1" stop-color="#F97316"/>
-    </linearGradient>
-    <linearGradient id="screen" x1="810" y1="52" x2="1076" y2="364" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0F172A"/>
-      <stop offset="1" stop-color="#020617"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9DB6C8" stroke-opacity=".07"/>
     </pattern>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path d="M0 0H4" stroke="#E5E7EB" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0 0 0 0 0 0.8 0 0 0 0 1 0 0 0 0.55 0"/>
-      <feMerge>
-        <feMergeNode/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <filter id="amberGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.95 0 0 0 0 0.45 0 0 0 0 0.12 0 0 0 0.48 0"/>
-      <feMerge>
-        <feMergeNode/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <rect width="1280" height="420" rx="30" fill="url(#bg)"/>
-  <rect width="1280" height="420" rx="30" fill="url(#grid)"/>
-  <rect width="1280" height="420" rx="30" fill="url(#scan)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#50677B" stroke-opacity=".45"/>
 
-  <path d="M70 337C193 246 294 360 432 272C560 190 660 242 762 170C894 78 1010 142 1194 64" stroke="url(#neon)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/>
-  <path d="M76 355C228 302 320 384 496 306C626 249 742 277 878 207C1004 143 1084 184 1210 118" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+  <rect x="56" y="54" width="5" height="151" rx="2.5" fill="#39D0C4"/>
+  <text x="84" y="111" fill="#F4F8FA" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="2">QIANSHU LAB</text>
+  <text x="86" y="154" fill="#A8C3D3" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.4">MOBILE SECURITY  /  REVERSE ENGINEERING  /  TOOLING</text>
+  <path d="M86 178H651" stroke="#50677B" stroke-opacity=".8"/>
+  <text x="86" y="207" fill="#4FE1D1" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2">TRACE  →  VERIFY  →  BUILD</text>
 
-  <g opacity="0.72">
-    <path d="M80 82H310M80 118H222M80 154H274M80 190H184" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="2"/>
-    <path d="M1138 280H1210M1102 316H1210M1148 352H1210" stroke="#34D399" stroke-opacity="0.24" stroke-width="2"/>
-    <circle cx="326" cy="82" r="4" fill="#22D3EE"/>
-    <circle cx="238" cy="118" r="4" fill="#34D399"/>
-    <circle cx="290" cy="154" r="4" fill="#F97316"/>
-    <circle cx="1086" cy="316" r="4" fill="#22D3EE"/>
-  </g>
-
-  <g>
-    <rect x="794" y="56" width="238" height="306" rx="34" fill="#020617" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="2"/>
-    <rect x="817" y="92" width="192" height="230" rx="18" fill="url(#screen)" stroke="#475569" stroke-opacity="0.42"/>
-    <rect x="876" y="72" width="76" height="6" rx="3" fill="#334155"/>
-    <circle cx="914" cy="341" r="8" stroke="#334155" stroke-width="2"/>
-
-    <path d="M852 145H928L963 180H981" stroke="#22D3EE" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-    <path d="M852 215H902L935 248H981" stroke="#34D399" stroke-opacity="0.75" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-    <path d="M852 276H912L946 238" stroke="#F97316" stroke-opacity="0.8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#amberGlow)"/>
-
-    <circle cx="852" cy="145" r="5" fill="#22D3EE"/>
-    <circle cx="981" cy="180" r="5" fill="#22D3EE"/>
-    <circle cx="852" cy="215" r="5" fill="#34D399"/>
-    <circle cx="981" cy="248" r="5" fill="#34D399"/>
-    <circle cx="852" cy="276" r="5" fill="#F97316"/>
-    <circle cx="946" cy="238" r="5" fill="#F97316"/>
-
-    <text x="850" y="126" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">mobile.target</text>
-    <text x="852" y="196" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">runtime.trace</text>
-    <text x="852" y="258" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="13" letter-spacing="0">patch.diff</text>
-  </g>
-
-  <g>
-    <rect x="1038" y="94" width="154" height="154" rx="18" fill="#020617" fill-opacity="0.68" stroke="#34D399" stroke-opacity="0.32"/>
-    <circle cx="1115" cy="171" r="50" stroke="#22D3EE" stroke-opacity="0.26" stroke-width="2"/>
-    <circle cx="1115" cy="171" r="26" stroke="#34D399" stroke-opacity="0.48" stroke-width="2"/>
-    <path d="M1115 111V138M1115 204V231M1055 171H1082M1148 171H1175" stroke="#F8FAFC" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round"/>
-    <path d="M1080 136L1150 206M1150 136L1080 206" stroke="#F97316" stroke-opacity="0.46" stroke-width="1.5" stroke-linecap="round"/>
-  </g>
-
-  <g font-family="Consolas, 'Cascadia Mono', monospace">
-    <rect x="80" y="258" width="590" height="78" rx="14" fill="#020617" fill-opacity="0.66" stroke="#22D3EE" stroke-opacity="0.22"/>
-    <circle cx="108" cy="282" r="5" fill="#EF4444"/>
-    <circle cx="128" cy="282" r="5" fill="#F59E0B"/>
-    <circle cx="148" cy="282" r="5" fill="#22C55E"/>
-    <text x="104" y="309" fill="#A7F3D0" font-size="16" letter-spacing="0">&gt; frida -U -f sample.app --trace</text>
-    <text x="104" y="330" fill="#7DD3FC" font-size="16" letter-spacing="0">&gt; jadx / ida / burp / python</text>
-  </g>
-
-  <g>
-    <text x="80" y="132" fill="#F8FAFC" font-family="'Microsoft YaHei', 'Segoe UI', Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="0">乾枢实验室</text>
-    <text x="84" y="174" fill="#67E8F9" font-family="Consolas, 'Cascadia Mono', monospace" font-size="30" font-weight="700" letter-spacing="0">qianshulab.com</text>
-    <text x="84" y="210" fill="#CBD5E1" font-family="Consolas, 'Cascadia Mono', monospace" font-size="21" letter-spacing="0">Reverse Analysis / Mobile Security</text>
-    <text x="84" y="236" fill="#94A3B8" font-family="Consolas, 'Cascadia Mono', monospace" font-size="21" letter-spacing="0">Vulnerability Research / Security Tooling</text>
-  </g>
-
-  <g font-family="Consolas, 'Cascadia Mono', monospace" font-size="14" font-weight="700">
-    <rect x="80" y="356" width="118" height="30" rx="6" fill="#082F49" stroke="#22D3EE" stroke-opacity="0.45"/>
-    <text x="104" y="376" fill="#CFFAFE">REVERSE</text>
-    <rect x="212" y="356" width="106" height="30" rx="6" fill="#052E2B" stroke="#34D399" stroke-opacity="0.45"/>
-    <text x="239" y="376" fill="#D1FAE5">MOBILE</text>
-    <rect x="332" y="356" width="86" height="30" rx="6" fill="#431407" stroke="#F97316" stroke-opacity="0.52"/>
-    <text x="357" y="376" fill="#FED7AA">VULN</text>
-    <rect x="432" y="356" width="104" height="30" rx="6" fill="#111827" stroke="#94A3B8" stroke-opacity="0.42"/>
-    <text x="458" y="376" fill="#E5E7EB">TOOLS</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#C5D7E2">
+    <path d="M765 58H1129V202H765Z" fill="#0A1420" fill-opacity=".64" stroke="#4B6577" stroke-opacity=".7"/>
+    <path d="M765 94H1129" stroke="#4B6577" stroke-opacity=".7"/>
+    <circle cx="786" cy="76" r="5" fill="#39D0C4"/>
+    <circle cx="804" cy="76" r="5" fill="#3C7185"/>
+    <circle cx="822" cy="76" r="5" fill="#3C7185"/>
+    <text x="852" y="82" fill="#7F9AAD" font-size="13" letter-spacing="1">FIELD NOTES</text>
+    <text x="789" y="127"><tspan fill="#4FE1D1">01</tspan><tspan dx="22">inspect the client</tspan></text>
+    <text x="789" y="157"><tspan fill="#4FE1D1">02</tspan><tspan dx="22">test the behavior</tspan></text>
+    <text x="789" y="187"><tspan fill="#4FE1D1">03</tspan><tspan dx="22">document the result</tspan></text>
   </g>
 </svg>
