@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Qianshu Lab</title>
-  <desc id="desc">A playground for tools, experiments, and odd ideas. Make, break, repeat.</desc>
+  <desc id="desc">Side quests welcome. Tiny tools, big detours, and happy accidents.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B0D1D"/>
@@ -24,7 +24,7 @@
 
   <rect x="63" y="54" width="8" height="176" rx="4" fill="url(#accent)"/>
   <text x="98" y="117" fill="#F6F8FF" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="800" letter-spacing="2">QIANSHU LAB</text>
-  <text x="101" y="166" fill="#AFC2DC" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing=".7">tools / experiments / odd ideas</text>
+  <text x="101" y="166" fill="#AFC2DC" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing=".7">tiny tools / big detours / happy accidents</text>
   <text x="101" y="222" fill="#B9F77E" font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="1.5">&gt; make  /  break  /  repeat_</text>
 
   <g font-family="Consolas, 'Courier New', monospace">
@@ -35,8 +35,8 @@
     <circle cx="818" cy="64" r="5" fill="#B9F77E"/>
     <text x="947" y="69" fill="#7F91AF" font-size="12" letter-spacing="1">~/playground</text>
     <text x="782" y="114" fill="#B9F77E" font-size="15">qianshu@lab:~$ ls</text>
-    <text x="782" y="145" fill="#CED9EC" font-size="15">experiments/  tiny-tools/</text>
-    <text x="782" y="172" fill="#CED9EC" font-size="15">rabbit-holes/  notes/</text>
-    <text x="782" y="221" fill="#64E6D0" font-size="15">&gt; stay curious_</text>
+    <text x="782" y="145" fill="#CED9EC" font-size="15">tiny-tools/  experiments/</text>
+    <text x="782" y="172" fill="#CED9EC" font-size="15">rabbit-holes/  someday/</text>
+    <text x="782" y="221" fill="#64E6D0" font-size="15">&gt; side quests welcome_</text>
   </g>
 </svg>
